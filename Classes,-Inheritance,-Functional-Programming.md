@@ -10,3 +10,8 @@
 `object.foo.call(window);` changes the context to window.
 `object.foo.apply(window, [1,2,3]);` takes in only two arguments and works the same as the call method.
 `object.foo.bind(window);` returns a bound function and always executes foo with the context of window.
+
+# Functional Programming
+* As programs become bigger and more complex, it is important keep it as simple as possible.
+* Making the code more abstract and making individual functions and combining them is a good way to keep it less complex.
+* Replacing longer functions with shorter ones (using forEach rather than a for loop).
