@@ -1,6 +1,3 @@
-## Buffers:
-
-***
 
 * Buffer is a mechanism for reading/ manipulating streams of binary data. 
 * Binary is a set or collection of 1s and 0s.
