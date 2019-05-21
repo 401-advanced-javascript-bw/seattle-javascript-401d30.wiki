@@ -13,7 +13,7 @@
 * app.all( ) is used to load middleware functions at a path for all HTTP request methods. 
 
   
-
+---
   
 
 * Middleware: any number of functions invoked by express.js routing layer before final request handler is made.
