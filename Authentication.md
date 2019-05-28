@@ -1,0 +1,11 @@
+- Authentication: Process of verification that an individual, entity or website is who it claims to be. Performed by submitting a user name or ID and one or more itmes of private information that only a given user should know.
+- Session Management: Process by which server maintains the state of an entity interacting with it. Sessions are maintained on server by session identifier. Sessions should be unique per user.
+- Usernames should be case insensitive.
+- Minimum length for passwords should be enforced.
+  - at least 1 uppercase character
+  - at least 1 lowercase character
+  - at least 1 digit
+  - at least 1 special character
+  - at least 10 characters
+  - at most 128 characters
+- Re-authenticate for sensitive features'
