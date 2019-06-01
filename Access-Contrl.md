@@ -1,0 +1,23 @@
+### Role Back Action Control
+
+- Assinging system access to users based on their role in the organization.
+- Assignment of access rights becomes systematic and repeatable, easier to audit and correct any issues
+- Account owner:
+  - create new users, modify existing users, delete users.
+  - make changes to contacts, including billing contact
+- Role: describes the level of access that is associated with a user's account.
+- Multiple product roles: grant access to resources associated with multiple products.
+  - Full access: create, read, update, delete
+  - Read-only access: Only view
+- Custom roles: enable account owners to assign users different permissions for different products.
+  - Product:admin: create, read, update, delete
+  - Product: creator: create, read, update
+  - Product:observer: read only
+- Account roles: 
+  - Billing:admin: create, read, update, delete billing and payment resources 
+  - Billing:observer: Read only
+- Cloud Control Panel:
+  - Primary: automatically assigned to account, each has a single primary account.
+  - Billing: Automatically assigned to account and populated with billing address for account.
+  - Administrative: Assigned to users who handle administrative duties like billing and payments.
+  - Technical: Users who primarily perform technical tasks.
