@@ -48,6 +48,21 @@ Overall differences:
   - Inheritance
   - Polymorphism
 
+#### Load Testing
+
+- Not test driven development
+- Major goal is to break the server then examine why and how it broke
+
+#### Things to know:
+
+- Response Time: time between sending request and getting response back
+- Latency Time: time between sending request and start processing (10 ms for industry standard)
+- RPS (Requests per second): how many requests before it breaks (1k rps for industry standard for basic CRUD requests)
+- Scenario -> flow -> phase
+  - Scenario: create account, buy product, play a game, etc.
+  - Flow: specific step to perform action (get, post, get…)
+  - Phase: composed of duration, rps, scenario, how many rps you'll get at a certain time
+
 ```javascript
 //server.js
 const socketIO = require('socket.io')(3000)
