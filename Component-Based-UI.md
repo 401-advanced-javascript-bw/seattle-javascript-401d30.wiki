@@ -5,6 +5,9 @@
 - Virtual DOM is faster because all the changes you make happen in RAM, then final changes occur in the real DOM.
 - Uses JSX (basically HTML).
 - State: All the information a component needs to be able to interact with user. If not tied to user, there is no state.
+- State-based rendering: 
+  - this.setState( {property: value});
+  - set state is async function, you can't assume that the state has been changed
 
 #### Components
 
@@ -13,6 +16,7 @@
 - Every component must define a render method which must return JSX.
 - Dummy components only render information
 - Components communicate with one another using props (like argument to function).
+- Every component keeps track of its own state. Once there is a change in state, it reacts and renders between virtual DOM and actual DOM.
 
 #### Setup
 
